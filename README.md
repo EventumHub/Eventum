@@ -16,7 +16,7 @@ O sistema deverá permitir que organizadores realizem o cadastro de eventos acad
 *   Framework utilizado na implementação do servidor e disponibilização dos serviços da aplicação por meio de uma API REST.
 ## :construction: Status do Projeto
 **Em desenvolvimento**
-## :hammer_and_wrench: Acessando o sistema
+## :hammer_and_wrench: Organização do Desenvolvimento
 O desenvolvimento do projeto será realizado de maneira incremental, seguindo as iterações estabelecidas para a disciplina de Engenharia de Software e, por esta razão, as funcionalidades e tecnologias utilizadas estão submetidas a modificações. A organização das atividades e histórias de usuário será realizada por meio de um Quadro Scrum no GitHub Projects.
 
 A colaboração entre os integrantes será conduzida utilizando Git e GitHub, por meio de repositórios individuais derivados do repositório principal (forks), contribuições por commits e integração das implementações através de pull requests e merges.
